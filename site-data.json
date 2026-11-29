@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:42:27.892301Z",
+  "updated": "2026-11-29T12:36:58.945655Z",
   "fixtures": [
     {
       "id": "20260823-newcastle-united",
@@ -353,13 +353,13 @@
       "competition": "Premier League",
       "venue": "Hill Dickinson Stadium",
       "broadcastUS": "USA Network",
-      "status": "scheduled",
-      "scoreFor": null,
-      "scoreAgainst": null,
+      "status": "live",
+      "scoreFor": 1,
+      "scoreAgainst": 1,
       "broadcastUSSource": "https://www.nbcsports.com/pressbox/press-releases/first-place-arsenal-host-third-place-manchester-city-this-sunday-nov-29-at-11-30-a-m-et-on-usa-network-and-telemundo-headlining-nbc-sports-premier-league-coverage-this-weekend",
       "broadcastCheckedAt": "2026-11-29T08:42:16.498087Z",
       "broadcastConfidence": "official match-specific",
-      "liveStatus": "",
+      "liveStatus": "34",
       "broadcastUSSpanish": "Universo",
       "broadcastUSSpanishSource": "https://www.nbcsports.com/pressbox/press-releases/first-place-arsenal-host-third-place-manchester-city-this-sunday-nov-29-at-11-30-a-m-et-on-usa-network-and-telemundo-headlining-nbc-sports-premier-league-coverage-this-weekend",
       "broadcastUSSpanishConfidence": "official match-specific",

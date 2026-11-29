@@ -1260,10 +1260,11 @@
       "home": "Everton",
       "away": "Liverpool",
       "venue": "Hill Dickinson Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "34"
     },
     {
       "round": 12,
@@ -5816,7 +5817,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-11-29T08:42:27.892301Z",
+  "updated": "2026-11-29T12:36:58.945655Z",
   "milkCupMatches": [
     {
       "id": "401842433",
