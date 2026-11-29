@@ -1227,9 +1227,9 @@
       "home": "Leeds United",
       "away": "Coventry City",
       "venue": "Elland Road",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1238,9 +1238,9 @@
       "home": "Manchester United",
       "away": "Brentford",
       "venue": "Old Trafford",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 4,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1249,9 +1249,9 @@
       "home": "Ipswich Town",
       "away": "Aston Villa",
       "venue": "Portman Road",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1260,11 +1260,10 @@
       "home": "Everton",
       "away": "Liverpool",
       "venue": "Hill Dickinson Stadium",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "34"
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 12,
@@ -1316,10 +1315,11 @@
       "home": "Arsenal",
       "away": "Manchester City",
       "venue": "Emirates Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "54"
     },
     {
       "round": 13,
@@ -5817,7 +5817,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-11-29T12:36:58.945655Z",
+  "updated": "2026-11-29T17:46:01.840545Z",
   "milkCupMatches": [
     {
       "id": "401842433",
