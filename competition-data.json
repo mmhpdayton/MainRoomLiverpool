@@ -1484,10 +1484,10 @@
       "away": "Coventry City",
       "venue": "Old Trafford",
       "homeScore": 3,
-      "awayScore": 0,
+      "awayScore": 1,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "32"
+      "liveStatus": "54"
     },
     {
       "round": 14,
@@ -5820,7 +5820,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-05T17:10:22.942953Z",
+  "updated": "2026-12-05T17:52:52.478074Z",
   "milkCupMatches": [
     {
       "id": "401842433",
@@ -8662,7 +8662,7 @@
       "homeScore": 2,
       "awayScore": 2,
       "status": "live",
-      "liveStatus": "97",
+      "liveStatus": "P",
       "venue": "Vale Park",
       "source": "ESPN competition scoreboard"
     },
@@ -8688,9 +8688,9 @@
       "home": "Rochdale",
       "away": "Newport County",
       "homeScore": 2,
-      "awayScore": 2,
+      "awayScore": 3,
       "status": "live",
-      "liveStatus": "99",
+      "liveStatus": "120+1",
       "venue": "Crown Oil Arena",
       "source": "ESPN competition scoreboard"
     },
@@ -8758,9 +8758,9 @@
       "home": "Dover Athletic",
       "away": "Leicester City",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "liveStatus": "Scheduled",
+      "awayScore": 1,
+      "status": "live",
+      "liveStatus": "36",
       "venue": "Crabble Athletic Ground",
       "source": "ESPN competition scoreboard"
     },
