@@ -1513,10 +1513,11 @@
       "home": "Everton",
       "away": "Fulham",
       "venue": "Hill Dickinson Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "8"
     },
     {
       "round": 14,
@@ -1524,10 +1525,11 @@
       "home": "Newcastle United",
       "away": "Sunderland",
       "venue": "St. James' Park",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "9"
     },
     {
       "round": 14,
@@ -5816,7 +5818,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-06T13:24:52.757450Z",
+  "updated": "2026-12-06T14:09:52.368932Z",
   "milkCupMatches": [
     {
       "id": "401842433",
