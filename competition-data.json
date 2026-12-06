@@ -1436,9 +1436,9 @@
       "home": "Chelsea",
       "away": "Liverpool",
       "venue": "Stamford Bridge",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1447,9 +1447,9 @@
       "home": "AFC Bournemouth",
       "away": "Hull City",
       "venue": "Vitality Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1458,9 +1458,9 @@
       "home": "Aston Villa",
       "away": "Crystal Palace",
       "venue": "Villa Park",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1469,9 +1469,9 @@
       "home": "Leeds United",
       "away": "Ipswich Town",
       "venue": "Elland Road",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1480,9 +1480,9 @@
       "home": "Manchester United",
       "away": "Coventry City",
       "venue": "Old Trafford",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1491,9 +1491,9 @@
       "home": "Nottingham Forest",
       "away": "Brighton & Hove Albion",
       "venue": "The City Ground",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1502,9 +1502,9 @@
       "home": "Brentford",
       "away": "Manchester City",
       "venue": "Gtech Community Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -5816,7 +5816,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-05T23:14:25.881664Z",
+  "updated": "2026-12-06T03:56:27.442622Z",
   "milkCupMatches": [
     {
       "id": "401842433",
@@ -8769,8 +8769,8 @@
       "away": "Kidderminster Harriers",
       "homeScore": 3,
       "awayScore": 3,
-      "status": "live",
-      "liveStatus": "P",
+      "status": "final",
+      "liveStatus": "FT-Pens",
       "venue": "SO Legal Stadium",
       "source": "ESPN competition scoreboard"
     },
