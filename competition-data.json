@@ -1476,7 +1476,7 @@
     },
     {
       "round": 14,
-      "date": "2026-12-05T15:00:00Z",
+      "date": "2026-12-05T16:35:00Z",
       "home": "Manchester United",
       "away": "Coventry City",
       "venue": "Old Trafford",
@@ -5816,7 +5816,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-06T03:56:27.442622Z",
+  "updated": "2026-12-06T13:24:52.757450Z",
   "milkCupMatches": [
     {
       "id": "401842433",
@@ -8782,9 +8782,9 @@
       "home": "Salisbury FC",
       "away": "Blackpool",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "liveStatus": "Scheduled",
+      "awayScore": 2,
+      "status": "live",
+      "liveStatus": "49'",
       "venue": "The Raymond McEnhill Stadium",
       "source": "ESPN competition scoreboard"
     },
