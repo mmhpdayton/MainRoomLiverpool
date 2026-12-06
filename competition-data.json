@@ -1513,11 +1513,10 @@
       "home": "Everton",
       "away": "Fulham",
       "venue": "Hill Dickinson Stadium",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "8"
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 14,
@@ -1525,11 +1524,10 @@
       "home": "Newcastle United",
       "away": "Sunderland",
       "venue": "St. James' Park",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "9"
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 14,
@@ -5818,7 +5816,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-06T14:09:52.368932Z",
+  "updated": "2026-12-06T21:50:32.044776Z",
   "milkCupMatches": [
     {
       "id": "401842433",
@@ -8784,9 +8782,9 @@
       "home": "Salisbury FC",
       "away": "Blackpool",
       "homeScore": 0,
-      "awayScore": 2,
-      "status": "live",
-      "liveStatus": "49'",
+      "awayScore": 3,
+      "status": "final",
+      "liveStatus": "FT",
       "venue": "The Raymond McEnhill Stadium",
       "source": "ESPN competition scoreboard"
     },
@@ -8797,10 +8795,10 @@
       "date": "2026-12-06T14:30Z",
       "home": "AFC Fylde",
       "away": "Luton Town",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "liveStatus": "Scheduled",
+      "homeScore": 2,
+      "awayScore": 4,
+      "status": "final",
+      "liveStatus": "FT",
       "venue": "Mill Farm Sports Village",
       "source": "ESPN competition scoreboard"
     },
@@ -8811,10 +8809,10 @@
       "date": "2026-12-06T15:15Z",
       "home": "Crewe Alexandra",
       "away": "Plymouth Argyle",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "liveStatus": "Scheduled",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "final",
+      "liveStatus": "AET",
       "venue": "Mornflake Stadium",
       "source": "ESPN competition scoreboard"
     },
@@ -8826,9 +8824,9 @@
       "home": "Plymouth Parkway",
       "away": "Barnet",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "liveStatus": "Scheduled",
+      "awayScore": 1,
+      "status": "final",
+      "liveStatus": "AET",
       "venue": "Manadon Sports Hub",
       "source": "ESPN competition scoreboard"
     },
