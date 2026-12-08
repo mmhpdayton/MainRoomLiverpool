@@ -5816,7 +5816,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-07T15:12:26.403989Z",
+  "updated": "2026-12-08T04:20:22.256093Z",
   "milkCupMatches": [
     {
       "id": "401842433",
@@ -8837,10 +8837,10 @@
       "date": "2026-12-07T19:30Z",
       "home": "Guiseley",
       "away": "Notts County",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "scheduled",
-      "liveStatus": "Scheduled",
+      "homeScore": 2,
+      "awayScore": 4,
+      "status": "final",
+      "liveStatus": "FT",
       "venue": "Nethermoor Park",
       "source": "ESPN competition scoreboard"
     }
