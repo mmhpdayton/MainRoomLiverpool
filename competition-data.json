@@ -5178,9 +5178,9 @@
       "home": "Villarreal",
       "away": "Sabah",
       "venue": "Estadio de la Cerámica",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 4,
+      "awayScore": 2,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5189,9 +5189,9 @@
       "home": "Viking",
       "away": "Feyenoord",
       "venue": "Viking stadion",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5200,9 +5200,9 @@
       "home": "Bayern Munich",
       "away": "Slavia Praha",
       "venue": "Fußball Arena München",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 3,
+      "awayScore": 5,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5211,9 +5211,9 @@
       "home": "Barcelona",
       "away": "Manchester City",
       "venue": "Camp Nou",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5222,9 +5222,9 @@
       "home": "Roma",
       "away": "Sporting CP",
       "venue": "Stadio Olimpico",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5233,9 +5233,9 @@
       "home": "Aston Villa",
       "away": "Paris Saint-Germain",
       "venue": "Villa Park",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5244,9 +5244,9 @@
       "home": "Manchester United",
       "away": "RB Leipzig",
       "venue": "Old Trafford",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5255,9 +5255,9 @@
       "home": "Napoli",
       "away": "Club Brugge",
       "venue": "Stadio Diego Armando Maradona",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5266,9 +5266,9 @@
       "home": "AEK Athens",
       "away": "Galatasaray",
       "venue": "AEK Arena",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5816,7 +5816,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-09T02:34:05.984216Z",
+  "updated": "2026-12-09T16:33:45.223008Z",
   "milkCupMatches": [
     {
       "id": "401842433",
