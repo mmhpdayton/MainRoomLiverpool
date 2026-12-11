@@ -5277,9 +5277,9 @@
       "home": "Real Betis",
       "away": "Como",
       "venue": " La Cartuja de Sevilla",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5288,9 +5288,9 @@
       "home": "Slovan Bratislava",
       "away": "Shakhtar Donetsk",
       "venue": "Národný futbalový štadión ",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5299,9 +5299,9 @@
       "home": "Liverpool",
       "away": "Porto",
       "venue": "Anfield",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5310,9 +5310,9 @@
       "home": "Arsenal",
       "away": "Real Madrid",
       "venue": "Arsenal Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 2,
+      "awayScore": 4,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5321,9 +5321,9 @@
       "home": "Borussia Dortmund",
       "away": "Inter",
       "venue": "BVB Stadion Dortmund",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5332,9 +5332,9 @@
       "home": "PSV Eindhoven",
       "away": "Atlético de Madrid",
       "venue": "PSV Stadion",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5343,9 +5343,9 @@
       "home": "Stuttgart",
       "away": "Lille",
       "venue": "Arena Stuttgart",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5354,9 +5354,9 @@
       "home": "LASK",
       "away": "Fenerbahçe",
       "venue": "Oberösterreich Arena",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5365,9 +5365,9 @@
       "home": "Lens",
       "away": "Bodø/Glimt",
       "venue": "Stade Bollaert-Delelis",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 4,
+      "awayScore": 0,
+      "status": "final",
       "source": "FixtureDownload schedule baseline; UEFA official fixture cross-check"
     },
     {
@@ -5816,7 +5816,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-10T06:50:20.180743Z",
+  "updated": "2026-12-11T00:04:49.836452Z",
   "milkCupMatches": [
     {
       "id": "401842433",
