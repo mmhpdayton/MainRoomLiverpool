@@ -1546,9 +1546,9 @@
       "home": "Fulham",
       "away": "Brentford",
       "venue": "Craven Cottage",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1557,9 +1557,9 @@
       "home": "Ipswich Town",
       "away": "Newcastle United",
       "venue": "Portman Road",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1568,9 +1568,9 @@
       "home": "Liverpool",
       "away": "Leeds United",
       "venue": "Anfield",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1579,9 +1579,9 @@
       "home": "Manchester City",
       "away": "Chelsea",
       "venue": "Etihad Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -5816,7 +5816,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-13T00:02:19.746308Z",
+  "updated": "2026-12-13T13:22:06.348989Z",
   "milkCupMatches": [
     {
       "id": "401842433",
