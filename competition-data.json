@@ -1590,9 +1590,9 @@
       "home": "Arsenal",
       "away": "AFC Bournemouth",
       "venue": "Emirates Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 4,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1601,9 +1601,9 @@
       "home": "Brighton & Hove Albion",
       "away": "Everton",
       "venue": "American Express Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1612,9 +1612,9 @@
       "home": "Sunderland",
       "away": "Nottingham Forest",
       "venue": "Stadium of Light",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1623,9 +1623,9 @@
       "home": "Coventry City",
       "away": "Aston Villa",
       "venue": "Coventry Building Society Arena",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 6,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1634,9 +1634,9 @@
       "home": "Crystal Palace",
       "away": "Manchester United",
       "venue": "Selhurst Park",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1645,10 +1645,11 @@
       "home": "Hull City",
       "away": "Tottenham Hotspur",
       "venue": "MKM Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "90"
     },
     {
       "round": 16,
@@ -5816,7 +5817,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-14T05:01:28.548988Z",
+  "updated": "2026-12-14T22:30:21.721862Z",
   "milkCupMatches": [
     {
       "id": "401842433",
