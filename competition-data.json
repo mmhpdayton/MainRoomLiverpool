@@ -1700,11 +1700,10 @@
       "home": "Liverpool",
       "away": "Tottenham Hotspur",
       "venue": "Anfield",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "90"
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 16,
@@ -5817,7 +5816,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-19T20:14:47.559951Z",
+  "updated": "2026-12-19T23:01:35.459662Z",
   "milkCupMatches": [
     {
       "id": "401842433",
