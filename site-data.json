@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:59:40.233396Z",
+  "updated": "2026-12-19T18:51:53.691020Z",
   "fixtures": [
     {
       "id": "20260823-newcastle-united",
@@ -453,13 +453,13 @@
       "competition": "Premier League",
       "venue": "Anfield",
       "broadcastUS": "Peacock • NBC",
-      "status": "scheduled",
-      "scoreFor": null,
-      "scoreAgainst": null,
+      "status": "live",
+      "scoreFor": 1,
+      "scoreAgainst": 1,
       "broadcastUSSource": "https://www.nbcsports.com/pressbox/press-releases/first-place-arsenal-host-manchester-united-this-sunday-dec-20-at-11-30-a-m-et-on-nbc-peacock-and-telemundo-as-premier-league-festive-fixtures-kicks-off",
       "broadcastCheckedAt": "2026-12-19T16:59:32.532307Z",
       "broadcastConfidence": "official match-specific",
-      "liveStatus": "",
+      "liveStatus": "63",
       "broadcastUSSpanish": "Telemundo",
       "broadcastUSSpanishSource": "https://www.nbcsports.com/pressbox/press-releases/first-place-arsenal-host-manchester-united-this-sunday-dec-20-at-11-30-a-m-et-on-nbc-peacock-and-telemundo-as-premier-league-festive-fixtures-kicks-off",
       "broadcastUSSpanishConfidence": "official match-specific",
