@@ -1656,10 +1656,11 @@
       "home": "Brentford",
       "away": "Newcastle United",
       "venue": "Gtech Community Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "90"
     },
     {
       "round": 16,
@@ -5816,7 +5817,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-19T12:01:54.183714Z",
+  "updated": "2026-12-19T14:39:38.182856Z",
   "milkCupMatches": [
     {
       "id": "401842433",
