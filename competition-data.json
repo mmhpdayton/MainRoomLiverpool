@@ -1722,11 +1722,10 @@
       "home": "Nottingham Forest",
       "away": "Everton",
       "venue": "The City Ground",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "90+4"
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 16,
@@ -1734,11 +1733,10 @@
       "home": "Sunderland",
       "away": "Crystal Palace",
       "venue": "Stadium of Light",
-      "homeScore": 2,
-      "awayScore": 2,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "90"
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 16,
@@ -1746,10 +1744,11 @@
       "home": "Arsenal",
       "away": "Manchester United",
       "venue": "Emirates Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "90"
     },
     {
       "round": 16,
@@ -5818,7 +5817,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-20T16:03:09.811902Z",
+  "updated": "2026-12-20T19:18:21.045427Z",
   "milkCupMatches": [
     {
       "id": "401842433",
