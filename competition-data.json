@@ -1755,10 +1755,11 @@
       "home": "Chelsea",
       "away": "Aston Villa",
       "venue": "Stamford Bridge",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "90"
     },
     {
       "round": 17,
@@ -5816,7 +5817,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-21T15:07:19.672481Z",
+  "updated": "2026-12-21T22:36:36.222480Z",
   "milkCupMatches": [
     {
       "id": "401842433",
