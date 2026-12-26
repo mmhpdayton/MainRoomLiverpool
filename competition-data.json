@@ -1777,11 +1777,10 @@
       "home": "Everton",
       "away": "Sunderland",
       "venue": "Hill Dickinson Stadium",
-      "homeScore": 0,
-      "awayScore": 2,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "90+4"
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 17,
@@ -1800,11 +1799,10 @@
       "home": "Ipswich Town",
       "away": "Brentford",
       "venue": "Portman Road",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "90+4"
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 17,
@@ -1812,11 +1810,10 @@
       "home": "Tottenham Hotspur",
       "away": "AFC Bournemouth",
       "venue": "Tottenham Hotspur Stadium",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "90+6"
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 17,
@@ -1835,11 +1832,11 @@
       "home": "Newcastle United",
       "away": "Manchester City",
       "venue": "St. James' Park",
-      "homeScore": 0,
-      "awayScore": 1,
+      "homeScore": 1,
+      "awayScore": 2,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "38"
+      "liveStatus": "45+3"
     },
     {
       "round": 17,
@@ -5823,7 +5820,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-26T20:40:41.130394Z",
+  "updated": "2026-12-26T20:50:26.995916Z",
   "milkCupMatches": [
     {
       "id": "401842433",
