@@ -1835,10 +1835,11 @@
       "home": "Newcastle United",
       "away": "Manchester City",
       "venue": "St. James' Park",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "38"
     },
     {
       "round": 17,
@@ -5822,7 +5823,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-26T16:55:05.089234Z",
+  "updated": "2026-12-26T20:40:41.130394Z",
   "milkCupMatches": [
     {
       "id": "401842433",
