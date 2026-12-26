@@ -1846,7 +1846,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": ""
     },
     {
       "round": 17,
@@ -1857,7 +1858,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": ""
     },
     {
       "round": 17,
@@ -1868,7 +1870,8 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": ""
     },
     {
       "round": 18,
@@ -5816,7 +5819,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-25T21:56:28.798203Z",
+  "updated": "2026-12-26T02:18:28.394160Z",
   "milkCupMatches": [
     {
       "id": "401842433",
