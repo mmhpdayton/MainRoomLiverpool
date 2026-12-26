@@ -1778,10 +1778,10 @@
       "away": "Sunderland",
       "venue": "Hill Dickinson Stadium",
       "homeScore": 0,
-      "awayScore": 1,
+      "awayScore": 2,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "59"
+      "liveStatus": "90+4"
     },
     {
       "round": 17,
@@ -1804,7 +1804,7 @@
       "awayScore": 0,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "59"
+      "liveStatus": "90+4"
     },
     {
       "round": 17,
@@ -1816,7 +1816,7 @@
       "awayScore": 0,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "61"
+      "liveStatus": "90+6"
     },
     {
       "round": 17,
@@ -5822,7 +5822,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-26T16:19:35.490573Z",
+  "updated": "2026-12-26T16:55:05.089234Z",
   "milkCupMatches": [
     {
       "id": "401842433",
