@@ -1777,10 +1777,11 @@
       "home": "Everton",
       "away": "Sunderland",
       "venue": "Hill Dickinson Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "59"
     },
     {
       "round": 17,
@@ -1799,10 +1800,11 @@
       "home": "Ipswich Town",
       "away": "Brentford",
       "venue": "Portman Road",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "59"
     },
     {
       "round": 17,
@@ -1810,10 +1812,11 @@
       "home": "Tottenham Hotspur",
       "away": "AFC Bournemouth",
       "venue": "Tottenham Hotspur Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "61"
     },
     {
       "round": 17,
@@ -5819,7 +5822,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-26T09:51:43.591647Z",
+  "updated": "2026-12-26T16:19:35.490573Z",
   "milkCupMatches": [
     {
       "id": "401842433",
