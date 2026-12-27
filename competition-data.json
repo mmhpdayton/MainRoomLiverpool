@@ -1845,9 +1845,9 @@
       "venue": "Coventry Building Society Arena",
       "homeScore": 1,
       "awayScore": 3,
-      "status": "live",
+      "status": "scheduled",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "FT"
+      "liveStatus": ""
     },
     {
       "round": 17,
@@ -1857,9 +1857,9 @@
       "venue": "Old Trafford",
       "homeScore": 2,
       "awayScore": 0,
-      "status": "live",
+      "status": "scheduled",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "75"
+      "liveStatus": ""
     },
     {
       "round": 17,
@@ -1867,11 +1867,11 @@
       "home": "Crystal Palace",
       "away": "Arsenal",
       "venue": "Selhurst Park",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": ""
+      "liveStatus": "40"
     },
     {
       "round": 18,
@@ -5819,7 +5819,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-27T18:04:05.903958Z",
+  "updated": "2026-12-27T19:42:47.587899Z",
   "milkCupMatches": [
     {
       "id": "401842433",
