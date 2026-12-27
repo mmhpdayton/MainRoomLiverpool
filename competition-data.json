@@ -1869,9 +1869,9 @@
       "venue": "Selhurst Park",
       "homeScore": 1,
       "awayScore": 1,
-      "status": "live",
+      "status": "scheduled",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "FT"
+      "liveStatus": ""
     },
     {
       "round": 18,
@@ -5819,7 +5819,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-27T22:08:59.167236Z",
+  "updated": "2026-12-27T23:48:29.672482Z",
   "milkCupMatches": [
     {
       "id": "401842433",
