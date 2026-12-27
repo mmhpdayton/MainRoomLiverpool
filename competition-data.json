@@ -1867,11 +1867,11 @@
       "home": "Crystal Palace",
       "away": "Arsenal",
       "venue": "Selhurst Park",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 1,
+      "awayScore": 1,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "40"
+      "liveStatus": "FT"
     },
     {
       "round": 18,
@@ -5819,7 +5819,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-27T19:42:47.587899Z",
+  "updated": "2026-12-27T22:08:59.167236Z",
   "milkCupMatches": [
     {
       "id": "401842433",
