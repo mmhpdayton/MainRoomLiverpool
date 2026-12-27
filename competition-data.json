@@ -1843,11 +1843,11 @@
       "home": "Coventry City",
       "away": "Chelsea",
       "venue": "Coventry Building Society Arena",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": ""
+      "liveStatus": "28"
     },
     {
       "round": 17,
@@ -5819,7 +5819,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-27T07:08:54.715702Z",
+  "updated": "2026-12-27T14:30:10.232335Z",
   "milkCupMatches": [
     {
       "id": "401842433",
