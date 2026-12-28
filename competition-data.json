@@ -1845,7 +1845,7 @@
       "venue": "Coventry Building Society Arena",
       "homeScore": 1,
       "awayScore": 3,
-      "status": "scheduled",
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline",
       "liveStatus": ""
     },
@@ -1857,7 +1857,7 @@
       "venue": "Old Trafford",
       "homeScore": 2,
       "awayScore": 0,
-      "status": "scheduled",
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline",
       "liveStatus": ""
     },
@@ -1869,7 +1869,7 @@
       "venue": "Selhurst Park",
       "homeScore": 1,
       "awayScore": 1,
-      "status": "scheduled",
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline",
       "liveStatus": ""
     },
@@ -5819,7 +5819,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-27T23:48:29.672482Z",
+  "updated": "2026-12-28T06:18:21.080586Z",
   "milkCupMatches": [
     {
       "id": "401842433",
