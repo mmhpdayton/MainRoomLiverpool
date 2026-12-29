@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:57:30.988201Z",
+  "updated": "2026-12-29T23:32:22.706258Z",
   "fixtures": [
     {
       "id": "20260823-newcastle-united",
@@ -13,13 +13,13 @@
       "scoreFor": 2,
       "scoreAgainst": 2,
       "broadcastUSSource": "https://www.nbcsports.com/pressbox/press-releases/the-2026-27-premier-league-season-kicks-off-in-one-month-across-platforms-of-nbcuniversal-with-nbc-sports-studio-team-on-site-in-u-k",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "official match-specific",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20260829-nottingham-forest",
@@ -33,13 +33,13 @@
       "scoreFor": 2,
       "scoreAgainst": 2,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20260904-ipswich-town",
@@ -53,13 +53,13 @@
       "scoreFor": 2,
       "scoreAgainst": 0,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20260909-atletico-de-madrid",
@@ -75,11 +75,11 @@
       "broadcastUSSource": "Paramount Press Express — every UEFA match streams on Paramount+",
       "broadcastConfidence": "official rights baseline",
       "liveStatus": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastUSSpanish": "UniMás • TUDN • ViX",
       "broadcastUSSpanishSource": "https://www.tudn.com/futbol/partidos-hoy-miercoles-9-septiembre-2026-mexicanos-en-el-exterior-y-champions-league",
       "broadcastUSSpanishConfidence": "official match-specific",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20260912-fulham",
@@ -93,13 +93,13 @@
       "scoreFor": 0,
       "scoreAgainst": 0,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20260915-tottenham-hotspur-carabao",
@@ -115,11 +115,11 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "fixtureSource": "Liverpool FC official — fixture moved to 15 September 2026",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20260920-afc-bournemouth",
@@ -133,13 +133,13 @@
       "scoreFor": 1,
       "scoreAgainst": 0,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261010-manchester-city",
@@ -153,7 +153,7 @@
       "scoreFor": 0,
       "scoreAgainst": 3,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "fixtureChangeSource": "Premier League fixture amendment — 2026-08-17",
       "broadcastUK": "Sky Sports",
@@ -161,7 +161,7 @@
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261014-lask",
@@ -177,11 +177,11 @@
       "broadcastUSSource": "Paramount Press Express — every UEFA match streams on Paramount+",
       "broadcastConfidence": "official rights baseline",
       "liveStatus": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261017-brentford",
@@ -195,13 +195,13 @@
       "scoreFor": 2,
       "scoreAgainst": 1,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261020-villarreal",
@@ -217,11 +217,11 @@
       "broadcastUSSource": "Paramount Press Express — every UEFA match streams on Paramount+",
       "broadcastConfidence": "official rights baseline",
       "liveStatus": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261024-brighton",
@@ -235,13 +235,13 @@
       "scoreFor": 2,
       "scoreAgainst": 0,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261031-arsenal",
@@ -255,7 +255,7 @@
       "scoreFor": 0,
       "scoreAgainst": 1,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "fixtureChangeSource": "Premier League fixture amendment — 2026-08-17",
       "broadcastUK": "Sky Sports",
@@ -263,7 +263,7 @@
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261104-fenerbahçe",
@@ -279,11 +279,11 @@
       "broadcastUSSource": "Paramount Press Express — every UEFA match streams on Paramount+",
       "broadcastConfidence": "official rights baseline",
       "liveStatus": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261107-crystal-palace",
@@ -297,13 +297,13 @@
       "scoreFor": 3,
       "scoreAgainst": 1,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261121-manchester-united",
@@ -317,13 +317,13 @@
       "scoreFor": 4,
       "scoreAgainst": 0,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261125-club-brugge",
@@ -339,11 +339,11 @@
       "broadcastUSSource": "Paramount Press Express — every UEFA match streams on Paramount+",
       "broadcastConfidence": "official rights baseline",
       "liveStatus": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261128-everton",
@@ -357,13 +357,13 @@
       "scoreFor": 1,
       "scoreAgainst": 1,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261202-sunderland",
@@ -377,13 +377,13 @@
       "scoreFor": 2,
       "scoreAgainst": 1,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261205-chelsea",
@@ -397,13 +397,13 @@
       "scoreFor": 0,
       "scoreAgainst": 3,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261209-porto",
@@ -419,11 +419,11 @@
       "broadcastUSSource": "Paramount Press Express — every UEFA match streams on Paramount+",
       "broadcastConfidence": "official rights baseline",
       "liveStatus": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261212-leeds-united",
@@ -437,13 +437,13 @@
       "scoreFor": 0,
       "scoreAgainst": 0,
       "broadcastUSSource": "https://www.nbcsports.com/pressbox/press-releases/second-place-manchester-city-host-chelsea-this-saturday-dec-12-at-12-30-p-m-et-on-nbc-peacock-and-telemundo-headlining-nbc-sports-premier-league-coverage-this-weekend",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "official match-specific",
       "liveStatus": "",
       "broadcastUSSpanish": "Telemundo",
       "broadcastUSSpanishSource": "https://www.nbcsports.com/pressbox/press-releases/second-place-manchester-city-host-chelsea-this-saturday-dec-12-at-12-30-p-m-et-on-nbc-peacock-and-telemundo-headlining-nbc-sports-premier-league-coverage-this-weekend",
       "broadcastUSSpanishConfidence": "official match-specific",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261219-tottenham",
@@ -457,13 +457,13 @@
       "scoreFor": 2,
       "scoreAgainst": 1,
       "broadcastUSSource": "https://www.nbcsports.com/pressbox/press-releases/first-place-arsenal-host-manchester-united-this-sunday-dec-20-at-11-30-a-m-et-on-nbc-peacock-and-telemundo-as-premier-league-festive-fixtures-kicks-off",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "official match-specific",
       "liveStatus": "",
       "broadcastUSSpanish": "Telemundo",
       "broadcastUSSpanishSource": "https://www.nbcsports.com/pressbox/press-releases/first-place-arsenal-host-manchester-united-this-sunday-dec-20-at-11-30-a-m-et-on-nbc-peacock-and-telemundo-as-premier-league-festive-fixtures-kicks-off",
       "broadcastUSSpanishConfidence": "official match-specific",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261226-hull-city",
@@ -477,13 +477,13 @@
       "scoreFor": 1,
       "scoreAgainst": 1,
       "broadcastUSSource": "https://www.nbcsports.com/pressbox/press-releases/premier-league-festive-fixtures-continue-this-weekend-with-seven-matches-on-boxing-day-sat-dec-26-and-record-three-weekend-matches-on-nbc",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "official match-specific",
       "liveStatus": "",
       "broadcastUSSpanish": "Telemundo",
       "broadcastUSSpanishSource": "https://www.nbcsports.com/pressbox/press-releases/premier-league-festive-fixtures-continue-this-weekend-with-seven-matches-on-boxing-day-sat-dec-26-and-record-three-weekend-matches-on-nbc",
       "broadcastUSSpanishConfidence": "official match-specific",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20261230-aston-villa",
@@ -497,13 +497,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "https://www.nbcsports.com/pressbox/press-releases/u-s-captain-tyler-adams-and-bournemouth-host-fifth-place-aston-villa-this-saturday-jan-2-on-nbc-peacock-and-universo-as-premier-league-festive-fixtures-conclude",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "official match-specific",
       "liveStatus": "",
       "broadcastUSSpanish": "Universo",
       "broadcastUSSpanishSource": "https://www.nbcsports.com/pressbox/press-releases/u-s-captain-tyler-adams-and-bournemouth-host-fifth-place-aston-villa-this-saturday-jan-2-on-nbc-peacock-and-universo-as-premier-league-festive-fixtures-conclude",
       "broadcastUSSpanishConfidence": "official match-specific",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270102-coventry-city",
@@ -517,13 +517,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "https://www.nbcsports.com/pressbox/press-releases/u-s-captain-tyler-adams-and-bournemouth-host-fifth-place-aston-villa-this-saturday-jan-2-on-nbc-peacock-and-universo-as-premier-league-festive-fixtures-conclude",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "official match-specific",
       "liveStatus": "",
       "broadcastUSSpanish": "Telemundo",
       "broadcastUSSpanishSource": "https://www.nbcsports.com/pressbox/press-releases/u-s-captain-tyler-adams-and-bournemouth-host-fifth-place-aston-villa-this-saturday-jan-2-on-nbc-peacock-and-universo-as-premier-league-festive-fixtures-conclude",
       "broadcastUSSpanishConfidence": "official match-specific",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270106-sunderland",
@@ -537,13 +537,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270116-crystal-palace",
@@ -557,13 +557,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270119-inter",
@@ -579,11 +579,11 @@
       "broadcastUSSource": "Paramount Press Express — every UEFA match streams on Paramount+",
       "broadcastConfidence": "official rights baseline",
       "liveStatus": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270123-manchester-united",
@@ -597,13 +597,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270127-lens",
@@ -619,11 +619,11 @@
       "broadcastUSSource": "Paramount Press Express — every UEFA match streams on Paramount+",
       "broadcastConfidence": "official rights baseline",
       "liveStatus": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270130-everton",
@@ -637,13 +637,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270206-arsenal",
@@ -657,13 +657,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270210-coventry-city",
@@ -677,13 +677,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270220-hull-city",
@@ -697,13 +697,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270227-tottenham",
@@ -717,13 +717,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270303-aston-villa",
@@ -737,13 +737,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270313-ipswich-town",
@@ -757,13 +757,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270320-fulham",
@@ -777,13 +777,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270410-newcastle-united",
@@ -797,13 +797,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270417-nottingham-forest",
@@ -817,13 +817,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270424-leeds-united",
@@ -837,13 +837,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270501-chelsea",
@@ -857,13 +857,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270508-manchester-city",
@@ -877,13 +877,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270515-brentford",
@@ -897,13 +897,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270523-brighton",
@@ -917,13 +917,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     },
     {
       "id": "20270530-afc-bournemouth",
@@ -937,13 +937,13 @@
       "scoreFor": null,
       "scoreAgainst": null,
       "broadcastUSSource": "",
-      "broadcastCheckedAt": "2026-12-29T17:57:20.510199Z",
+      "broadcastCheckedAt": "2026-12-29T23:32:12.943815Z",
       "broadcastConfidence": "",
       "liveStatus": "",
       "broadcastUSSpanish": "TBA",
       "broadcastUSSpanishSource": "",
       "broadcastUSSpanishConfidence": "",
-      "broadcastUSSpanishCheckedAt": "2026-12-29T17:57:22.841921Z"
+      "broadcastUSSpanishCheckedAt": "2026-12-29T23:32:14.773944Z"
     }
   ],
   "premierLeagueTable": [
@@ -963,31 +963,44 @@
     {
       "pos": 2,
       "team": "Manchester City",
-      "p": 17,
+      "p": 18,
       "w": 10,
-      "d": 4,
+      "d": 5,
       "l": 3,
       "gf": 34,
       "ga": 22,
       "gd": 12,
-      "pts": 34,
+      "pts": 35,
       "tableSource": "BBC Sport UK fallback"
     },
     {
       "pos": 3,
       "team": "Brighton & Hove Albion",
-      "p": 17,
+      "p": 18,
       "w": 10,
-      "d": 3,
+      "d": 4,
       "l": 4,
-      "gf": 36,
-      "ga": 11,
+      "gf": 37,
+      "ga": 12,
       "gd": 25,
-      "pts": 33,
+      "pts": 34,
       "tableSource": "BBC Sport UK fallback"
     },
     {
       "pos": 4,
+      "team": "Leeds United",
+      "p": 18,
+      "w": 8,
+      "d": 6,
+      "l": 4,
+      "gf": 27,
+      "ga": 14,
+      "gd": 13,
+      "pts": 30,
+      "tableSource": "BBC Sport UK fallback"
+    },
+    {
+      "pos": 5,
       "team": "Liverpool",
       "p": 17,
       "w": 8,
@@ -1000,7 +1013,7 @@
       "tableSource": "BBC Sport UK fallback"
     },
     {
-      "pos": 5,
+      "pos": 6,
       "team": "Aston Villa",
       "p": 17,
       "w": 7,
@@ -1010,19 +1023,6 @@
       "ga": 23,
       "gd": 8,
       "pts": 28,
-      "tableSource": "BBC Sport UK fallback"
-    },
-    {
-      "pos": 6,
-      "team": "Leeds United",
-      "p": 17,
-      "w": 7,
-      "d": 6,
-      "l": 4,
-      "gf": 22,
-      "ga": 14,
-      "gd": 8,
-      "pts": 27,
       "tableSource": "BBC Sport UK fallback"
     },
     {
@@ -1053,19 +1053,6 @@
     },
     {
       "pos": 9,
-      "team": "Hull City",
-      "p": 17,
-      "w": 6,
-      "d": 7,
-      "l": 4,
-      "gf": 23,
-      "ga": 17,
-      "gd": 6,
-      "pts": 25,
-      "tableSource": "BBC Sport UK fallback"
-    },
-    {
-      "pos": 10,
       "team": "Newcastle United",
       "p": 17,
       "w": 7,
@@ -1078,16 +1065,29 @@
       "tableSource": "BBC Sport UK fallback"
     },
     {
+      "pos": 10,
+      "team": "Hull City",
+      "p": 18,
+      "w": 6,
+      "d": 7,
+      "l": 5,
+      "gf": 23,
+      "ga": 22,
+      "gd": 1,
+      "pts": 25,
+      "tableSource": "BBC Sport UK fallback"
+    },
+    {
       "pos": 11,
       "team": "Tottenham Hotspur",
-      "p": 17,
+      "p": 18,
       "w": 6,
-      "d": 5,
+      "d": 6,
       "l": 6,
-      "gf": 18,
-      "ga": 17,
+      "gf": 19,
+      "ga": 18,
       "gd": 1,
-      "pts": 23,
+      "pts": 24,
       "tableSource": "BBC Sport UK fallback"
     },
     {
@@ -1105,6 +1105,19 @@
     },
     {
       "pos": 13,
+      "team": "Everton",
+      "p": 18,
+      "w": 4,
+      "d": 7,
+      "l": 7,
+      "gf": 18,
+      "ga": 25,
+      "gd": -7,
+      "pts": 19,
+      "tableSource": "BBC Sport UK fallback"
+    },
+    {
+      "pos": 14,
       "team": "Nottingham Forest",
       "p": 17,
       "w": 4,
@@ -1113,19 +1126,6 @@
       "gf": 17,
       "ga": 23,
       "gd": -6,
-      "pts": 18,
-      "tableSource": "BBC Sport UK fallback"
-    },
-    {
-      "pos": 14,
-      "team": "Everton",
-      "p": 17,
-      "w": 4,
-      "d": 6,
-      "l": 7,
-      "gf": 18,
-      "ga": 25,
-      "gd": -7,
       "pts": 18,
       "tableSource": "BBC Sport UK fallback"
     },
@@ -1645,16 +1645,28 @@
   "championsLeagueStatus": "2026–27 league phase • 36 teams • 8 matchdays",
   "news": [
     {
+      "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaUUtQWpidE52cU10UV9iSU5LZjhFRFJIVkYwekZpTmR1WGRwWlYwa2Qta0NaeDc5MEh3bDNWUzJhUTZGUjFITWFWekRKbUxjV3ZVeVVVMUFtNkRDR2FmWFZ3MWlqRGRfRlNOSXJ0UGZWbEJDYmprdi1qOW5CbElMOGtlUDEtbFFubU04N2ZoMWE1ZGQtc0x4Q1Z0VHNYbEk1?oc=5",
+      "published": "2026-12-29T22:26:00Z"
+    },
+    {
+      "title": "Andoni Iraola on Liverpool Injuries and Illness: “A Very Difficult Week”",
+      "source": "Liverpool Offside",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMl9TbzZNX0hnREIyYkh2bVlrSmVDbHZ5blRqOTFOMldRWTZFenFVMFlGZ1V3amRtYTFqelQ2RVBzX1RUdzNIS2NtMEpkNmo0YVZFQm1qRHJLZFhjUkRfR0F6V0FJQWxpdGhJdi10RDNQeENwLUVpOC1PbVhaampJQXRJZ2dsU2J5Um4xN3REYTgzdzVPYmc4d1pfOFhmcDBFcms1WGtOTVNOcFNNdzhXQU0ybTZXOUhuQVZtbGxFQlBmdnItZ0hxU3lLR3ljNktGVlVYNDRwQQ?oc=5",
+      "published": "2026-12-29T17:46:41Z"
+    },
+    {
       "title": "Premier League predictions: Man Utd vs Sunderland, Villa vs Liverpool and rest of GW18",
       "source": "The Athletic",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeWtHWVcxTC1LV3g0eVNPNmY1VGk3dlhncVZqZDhjRnE4THhuZWpRZm44MGVMemU0bEVNbFI4dkZaeUxSWVg2RTFRWmQzS3FQWGZzWFJZYmZuZXR0STVxZHdCU0FYSmJJazR2b0lDTHRqTlBQLWdNVldNZE0zVFg2SjR0M0hWZEFCNHNjYw?oc=5",
       "published": "2026-12-29T17:12:34Z"
     },
     {
-      "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaUUtQWpidE52cU10UV9iSU5LZjhFRFJIVkYwekZpTmR1WGRwWlYwa2Qta0NaeDc5MEh3bDNWUzJhUTZGUjFITWFWekRKbUxjV3ZVeVVVMUFtNkRDR2FmWFZ3MWlqRGRfRlNOSXJ0UGZWbEJDYmprdi1qOW5CbElMOGtlUDEtbFFubU04N2ZoMWE1ZGQtc0x4Q1Z0VHNYbEk1?oc=5",
-      "published": "2026-12-29T15:28:00Z"
+      "title": "Harvey Elliott Wants His Loan Terminated At Valencia",
+      "source": "Liverpool Offside",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNblhYMXlIcXlaY2M5OVN3eTl0MDVXR09YN3lRR1hiOXlsRU1GZGtKdzVVVW5GSVBGcjRfc2VLOXMwQ2Qta3B2bzJQSnVaeWswYkRDcjdjd0NxWnpKaGZNUzdZNS00dVFGeG9qcEkyQ2RVWmFKYWVnNjdiR1NzbnpsaVhxOTYwV1NWQmU1anBFdnBOZWg1VzV6Vk9FNDl4dUZHRVdlcGgxRWRubFJld0pTRUZmX2lockVBSnR1OGZSNF8?oc=5",
+      "published": "2026-12-29T14:39:34Z"
     },
     {
       "title": "PSG ramp up talks with record-breaking star amid Liverpool, Arsenal and Chelsea interest",
@@ -1663,22 +1675,10 @@
       "published": "2026-12-29T14:29:25Z"
     },
     {
-      "title": "Aston Villa v Liverpool: Team news",
-      "source": "Liverpool FC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWEVzMTZYc1k0bG41ZjFjRFNHNWNVcUFnS2ZjZ1IzeTlBcVFHSWZhMEcycmkweWJNQS1sNHgyTzJYeTU1T2NodjFYUnE1aEl2YlBiRlAzY1NXakdnZnZVTVptckVuWHU2T2xRTDhhMWM5SDJONGZEMExRd2F6T25uU1FGam9NNXc?oc=5",
-      "published": "2026-12-29T14:24:53Z"
-    },
-    {
       "title": "Liverpool loan watch: Djylian N’Guessan expected to join in January, what next for Harvey Elliott? - The Athletic",
       "source": "The Athletic",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa3BHdGoxQjNWWmc0YjlFMHV3OEdzaXJQWW1pdTJ2LTc1NkVFcW5PYjFpSzhNYWxSeGgyVldwSEdxUDlXbjA5Y2dMczVKYld4cF9SMUZaRUpDMjJnYm9fb1IzVGFMR0VsRlpaazUwa3VWeUEtLXZGOTgtRjF4VVYxNlRfejNhXzZoRFFELThVVFFmbmx6QlUwVGkycXIzU0ZCX3BXMnh5bkNNdm9fUVBlT25WeUdwSzhiUDg4NW56Vjh1R2Jhd2E0V1RGTkxlQllGZi1ZYktySFhHbk1JX2lGYQ?oc=5",
       "published": "2026-12-29T12:26:49Z"
-    },
-    {
-      "title": "Liverpool’s Lucca Brughmans has lost his Genk place, a first bump in the road for talented teen - The Athletic",
-      "source": "The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUVvRFA2c3AwUVNhM2g4dDVnbTNKU0hPdjA5NFJpU3J1TzJ1NzFVdXpjT2VmM3FGQlpPQmJsd0dQQXliOVZoLVR4aUNHUXNFZkJYMVdza0R1bkx5Zm1PYWZnWG96MnZPNUcyeTk1MGZNWEU4UjdVUDUzb25YZHZWaVJtX0lnTHlYVmZvOGRGMmdac2xtM3c?oc=5",
-      "published": "2026-12-29T11:47:40Z"
     },
     {
       "title": "Alexander Isak interview | Year in review and Liverpool's targets for 2027",
@@ -1705,16 +1705,16 @@
       "published": "2026-12-28T15:08:41Z"
     },
     {
-      "title": "Young Trey Nyoni On His Run Of Starts And What He’s Learning",
-      "source": "Liverpool Offside",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZU1QLVNrclQ1RXhOTHRZVkk2N0Zla0huaEhOWGE0TnRvckJGanFJdE9fMXNFQ3BwZ0NaT2t2RHBqNS1FQjA0Qkh6VXA1YTR2emdiQzl3VEp2X2tqNnRoV1RNc203OUJSanNWOFhiMkYyd205UHIwUy1tTGNhUjhVUUpRbFp1YlhwbHJDNm9iUXpiR1QwanEtU2VEQWpXMmZoUVUyV1ZuNmFuUVo2WThtZGpYZzlTamxuQ2NGWU1VSDIxYWpIaW1lZ1Y1UGtHa00tUEtrME1seVN3QS0xNTBUR0JhNTdxRmtC?oc=5",
-      "published": "2026-12-28T03:00:00Z"
+      "title": "Ronald Araujo interview | 'It's a real point of pride to wear the Liverpool shirt'",
+      "source": "Liverpool FC",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb1dMMW55eWI0Q21GbFBfcm9uWEkwRGVIOFY0elMxbV9vUDk0VmdqNjQ1U1ZXV1ZlZ0dCWXNHbE9zUG5BN3U5UnZ0cjhJNlFVZF9hVGg1UTR6dm5zZ1FpVTl3R0ZZOUpZTmUtd1hjTnZqWWVyOV82bFNkanc3LTIyWjFXWWp4dDhheDlQX0RR?oc=5",
+      "published": "2026-12-28T12:08:00Z"
     },
     {
-      "title": "Yankuba Minteh: The Liverpool Rumor That Won’t Fade",
-      "source": "Liverpool Offside",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFgybDVVT0JNS2hSb09qN0s1aEZPR0pJb2ZTUzFqQURkZW96cFF0TktlalhxMUY0ODJqd3Nrd0hkeHJybVRIaE1ZYVJ5S0RjZ3F2bWdBSnZJZUVRVU84MDBTZElDN2V3Q2ctOTFMeVpIVjNvOXJpWmNXLU8wckdjZ0M0dm9SM09MMC1WV3NIdlJyZm05VTB5aVRTWmMyZHVsd1BsSUsweERCWC0taTEyVFhUR2xpR0hKTXdXUA?oc=5",
-      "published": "2026-12-27T17:59:37Z"
+      "title": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
+      "source": "The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV1VmOUF1azhGN2NmVXplYUZ1UzhrbXRrYS15QnB1SjViYl9IR3FtRjFiMk5vbThDSVp1cUdySFY2WmYyUnlDdUphZExTeWNhUWExZnBPNDN4QzFlMlVxdWROUW90NHZWQkh1S1lWOVpjRmxpYllhV1pMQTNoMWdWa2MzeHJOcEZmanBYVEJ3VjNma25FOVRSWDh1OUFtQVp4X3dOalZ4TEI2ZnBvakh3UFI2N0I2LXZQTWVSU21STkNqYUNibl9DSXp6VVJvY0dyM1o0?oc=5",
+      "published": "2026-12-28T08:00:00Z"
     },
     {
       "title": "Man City beat Newcastle despite Donnarumma gaff, Brighton flying",
@@ -1735,6 +1735,12 @@
       "published": "2026-12-26T20:30:11Z"
     },
     {
+      "title": "Villa's deadly duo strike again in 2-0 win over Leeds",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZHFGdG8zVElhdmROS1FHZmQya096MmdjWi1VaWRxd3g0WUd2eUxEUnJMVVRaT1VMNFdDRnpoVUJsNjhSd3RlOXJ4UENDdkNoVGR3RV90alJOMnlZd2JhTkthYkFSVFZMTWhPTFdnS3lRTDZWZlZVeVppZHhqUldCd2xZNlVGcTFJZXd5ZGZDX1dhclQ2MkRVdWdlV0lScE4y?oc=5",
+      "published": "2026-12-26T15:21:40Z"
+    },
+    {
       "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLTlWYW5uVE85LTY1WnNVamd3azNTUTFwbC1QVHA2MXR1bmZCelZhVVdnd09HUG9YcTNRR0w2T3FxUHlMMHlSWnFXWHhpRk8xRmtLUXA5Y2FrT1VqMWFGTG1rZFhRLUdrcTd4ak9CN0tnZUdlUWE1dk5hSWFHci1ncmhwaDFWUkRqNV9mTDdLaUV6cXdM?oc=5",
@@ -1745,12 +1751,6 @@
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOXZ5aXY0cUdhWGR1M1UtT2piczlQM2huQUg0d3BvX3hjN3BPZV9BZkNKcW1Lb3ZSb0J6cFRKOHdTakwwcG1PaDZVMEVTU1Ezd1BVckU2enVfVVkyOXJDMGxoRkRyaGRxYUg4NzRKR1lXVW9vOTF2M1JObkR1VlZKYUQ5WTNFdWJaTjRwU1R1RmNHQXpwellrU2RQa29XWG5Qd0EyTzB0ekRXUXJ1R08zc3pTZjkyWUpQdnpOUUNGUHR2WThXaHZobFg5eHlSS0NyV1d2Q0Rqc1E?oc=5",
       "published": "2026-12-23T17:08:00Z"
-    },
-    {
-      "title": "Liverpool's Van Dijk doubtful for Hull clash amid defensive absences",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUTVTdGpnbGI5TWppNXNrbGk1ak5Zc0o2LWNnLVJCX285dDRVQjgwQVgxblJaRk13WmN3cmJZMGJYUlhLS25VSFN5eW1Eam9SUkg2NHdGalIwTjFJUGVQN0ZJOHE0U2FUZGVPa2lWSXhueUNsWVFyZ0tnb2d1LVlSR2hpNklfU3FDMWJwWldRQTRfdFZwaXJHVVByeDJSVWN1RzNBUFRhcXZFY3Q4eXJiMk9xWQ?oc=5",
-      "published": "2026-12-23T15:16:00Z"
     }
   ],
   "dataHealth": {
