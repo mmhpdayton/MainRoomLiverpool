@@ -1876,9 +1876,9 @@
       "home": "Hull City",
       "away": "Leeds United",
       "venue": "MKM Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 5,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1887,9 +1887,9 @@
       "home": "Tottenham Hotspur",
       "away": "Brighton & Hove Albion",
       "venue": "Tottenham Hotspur Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -1898,9 +1898,9 @@
       "home": "Everton",
       "away": "Manchester City",
       "venue": "Hill Dickinson Stadium",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "final",
       "source": "FixtureDownload schedule/results baseline"
     },
     {
@@ -5816,7 +5816,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-30T06:14:33.904261Z",
+  "updated": "2026-12-30T14:18:52.171382Z",
   "milkCupMatches": [
     {
       "id": "401842433",
