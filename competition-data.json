@@ -1913,7 +1913,7 @@
       "awayScore": 2,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "51"
+      "liveStatus": "86"
     },
     {
       "round": 18,
@@ -1922,10 +1922,10 @@
       "away": "AFC Bournemouth",
       "venue": "Selhurst Park",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "47"
+      "liveStatus": "82"
     },
     {
       "round": 18,
@@ -1937,7 +1937,7 @@
       "awayScore": 2,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "53"
+      "liveStatus": "88"
     },
     {
       "round": 18,
@@ -1945,11 +1945,11 @@
       "home": "Manchester United",
       "away": "Sunderland",
       "venue": "Old Trafford",
-      "homeScore": 1,
+      "homeScore": 2,
       "awayScore": 0,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "52"
+      "liveStatus": "87"
     },
     {
       "round": 18,
@@ -1958,10 +1958,10 @@
       "away": "Nottingham Forest",
       "venue": "St. James' Park",
       "homeScore": 2,
-      "awayScore": 1,
+      "awayScore": 2,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "52"
+      "liveStatus": "87"
     },
     {
       "round": 18,
@@ -1969,11 +1969,11 @@
       "home": "Aston Villa",
       "away": "Liverpool",
       "venue": "Villa Park",
-      "homeScore": 1,
-      "awayScore": 0,
+      "homeScore": 2,
+      "awayScore": 1,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "25"
+      "liveStatus": "45"
     },
     {
       "round": 18,
@@ -1982,10 +1982,10 @@
       "away": "Chelsea",
       "venue": "Portman Road",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "status": "live",
       "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "26"
+      "liveStatus": "45"
     },
     {
       "round": 19,
@@ -5823,7 +5823,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-30T20:41:55.671498Z",
+  "updated": "2026-12-30T21:18:42.112795Z",
   "milkCupMatches": [
     {
       "id": "401842433",
