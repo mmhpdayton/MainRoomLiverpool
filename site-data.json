@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T14:18:52.171382Z",
+  "updated": "2026-12-30T20:41:55.671498Z",
   "fixtures": [
     {
       "id": "20260823-newcastle-united",
@@ -493,13 +493,13 @@
       "competition": "Premier League",
       "venue": "Villa Park",
       "broadcastUS": "USA Network",
-      "status": "scheduled",
-      "scoreFor": null,
-      "scoreAgainst": null,
+      "status": "live",
+      "scoreFor": 0,
+      "scoreAgainst": 1,
       "broadcastUSSource": "https://www.nbcsports.com/pressbox/press-releases/u-s-captain-tyler-adams-and-bournemouth-host-fifth-place-aston-villa-this-saturday-jan-2-on-nbc-peacock-and-universo-as-premier-league-festive-fixtures-conclude",
       "broadcastCheckedAt": "2026-12-30T14:18:40.455035Z",
       "broadcastConfidence": "official match-specific",
-      "liveStatus": "",
+      "liveStatus": "25",
       "broadcastUSSpanish": "Universo",
       "broadcastUSSpanishSource": "https://www.nbcsports.com/pressbox/press-releases/u-s-captain-tyler-adams-and-bournemouth-host-fifth-place-aston-villa-this-saturday-jan-2-on-nbc-peacock-and-universo-as-premier-league-festive-fixtures-conclude",
       "broadcastUSSpanishConfidence": "official match-specific",

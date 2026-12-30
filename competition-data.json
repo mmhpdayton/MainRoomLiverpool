@@ -1909,10 +1909,11 @@
       "home": "Coventry City",
       "away": "Brentford",
       "venue": "Coventry Building Society Arena",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "51"
     },
     {
       "round": 18,
@@ -1920,10 +1921,11 @@
       "home": "Crystal Palace",
       "away": "AFC Bournemouth",
       "venue": "Selhurst Park",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "47"
     },
     {
       "round": 18,
@@ -1931,10 +1933,11 @@
       "home": "Fulham",
       "away": "Arsenal",
       "venue": "Craven Cottage",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "53"
     },
     {
       "round": 18,
@@ -1942,10 +1945,11 @@
       "home": "Manchester United",
       "away": "Sunderland",
       "venue": "Old Trafford",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "52"
     },
     {
       "round": 18,
@@ -1953,10 +1957,11 @@
       "home": "Newcastle United",
       "away": "Nottingham Forest",
       "venue": "St. James' Park",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "52"
     },
     {
       "round": 18,
@@ -1964,10 +1969,11 @@
       "home": "Aston Villa",
       "away": "Liverpool",
       "venue": "Villa Park",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "25"
     },
     {
       "round": 18,
@@ -1975,10 +1981,11 @@
       "home": "Ipswich Town",
       "away": "Chelsea",
       "venue": "Portman Road",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "FixtureDownload schedule/results baseline"
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "live",
+      "source": "FixtureDownload schedule/results baseline",
+      "liveStatus": "26"
     },
     {
       "round": 19,
@@ -5816,7 +5823,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-30T14:18:52.171382Z",
+  "updated": "2026-12-30T20:41:55.671498Z",
   "milkCupMatches": [
     {
       "id": "401842433",
