@@ -1910,10 +1910,9 @@
       "away": "Brentford",
       "venue": "Coventry Building Society Arena",
       "homeScore": 1,
-      "awayScore": 2,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "86"
+      "awayScore": 3,
+      "status": "final",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 18,
@@ -1922,10 +1921,9 @@
       "away": "AFC Bournemouth",
       "venue": "Selhurst Park",
       "homeScore": 0,
-      "awayScore": 1,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "82"
+      "awayScore": 2,
+      "status": "final",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 18,
@@ -1935,9 +1933,8 @@
       "venue": "Craven Cottage",
       "homeScore": 1,
       "awayScore": 2,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "88"
+      "status": "final",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 18,
@@ -1947,9 +1944,8 @@
       "venue": "Old Trafford",
       "homeScore": 2,
       "awayScore": 0,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "87"
+      "status": "final",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 18,
@@ -1959,9 +1955,8 @@
       "venue": "St. James' Park",
       "homeScore": 2,
       "awayScore": 2,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "87"
+      "status": "final",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 18,
@@ -1970,10 +1965,9 @@
       "away": "Liverpool",
       "venue": "Villa Park",
       "homeScore": 2,
-      "awayScore": 1,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "45"
+      "awayScore": 5,
+      "status": "final",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 18,
@@ -1982,10 +1976,9 @@
       "away": "Chelsea",
       "venue": "Portman Road",
       "homeScore": 0,
-      "awayScore": 1,
-      "status": "live",
-      "source": "FixtureDownload schedule/results baseline",
-      "liveStatus": "45"
+      "awayScore": 4,
+      "status": "final",
+      "source": "FixtureDownload schedule/results baseline"
     },
     {
       "round": 19,
@@ -5823,7 +5816,7 @@
     "milkCupMatches": "full competition scoreboard loaded (93 matches)",
     "faCupMatches": "full competition scoreboard loaded (123 matches)"
   },
-  "updated": "2026-12-30T21:18:42.112795Z",
+  "updated": "2026-12-31T02:38:17.192145Z",
   "milkCupMatches": [
     {
       "id": "401842433",
